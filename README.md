@@ -1,0 +1,1 @@
+# smart-ai-checkout-system
